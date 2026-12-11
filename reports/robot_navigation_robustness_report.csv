@@ -1,0 +1,5 @@
+Scenario,Start,Goal,Success,Valid Path,Path Length,Execution Time (ms)
+1,"(0, 0)","(19, 19)",True,True,38,1.4368
+2,"(0, 0)","(9, 19)",True,True,28,1.6041
+3,"(9, 19)","(19, 19)",True,True,10,0.078
+4,"(19, 19)","(0, 0)",True,True,38,0.2802

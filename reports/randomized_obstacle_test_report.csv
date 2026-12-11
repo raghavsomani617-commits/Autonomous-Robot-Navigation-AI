@@ -1,0 +1,11 @@
+Test,Obstacles,Navigation Success,Valid Path,Path Length,Execution Time (ms)
+1,45,True,True,38,2.8452
+2,45,True,True,38,2.4183
+3,45,True,True,38,2.6012
+4,45,True,True,38,2.3048
+5,44,True,True,38,1.9519
+6,45,True,True,38,2.3727
+7,45,True,True,38,2.172
+8,45,True,True,38,1.9969
+9,45,True,True,38,2.2919
+10,44,True,True,38,2.2518
