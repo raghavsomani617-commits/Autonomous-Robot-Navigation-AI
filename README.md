@@ -20,6 +20,27 @@ An AI-based autonomous robot navigation project implementing and comparing **BFS
 
 ## Project Objective
 To explore efficient autonomous robot navigation through intelligent path planning, obstacle avoidance, and algorithm performance evaluation.
+## Performance Analysis
+
+### Average Execution Time
+![Average Execution Time](reports/average_execution_time.png)
+
+### Median Execution Time
+![Median Execution Time](reports/median_execution_time.png)
+## Robustness Analysis
+
+### Obstacle Density vs Path Length
+![Obstacle Density Path Length](reports/obstacle_density_path_length.png)
+
+### Obstacle Density Stress Test
+
+[View Stress Test Data](reports/obstacle_density_stress_test.csv)
+
+### Obstacle Density Success Rate
+
+![Obstacle Density Success Rate](reports/obstacle_density_success_rate.png)
+
+
 
 ## Author
 **Raghav Somani**
