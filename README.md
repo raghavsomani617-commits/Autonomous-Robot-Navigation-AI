@@ -42,6 +42,18 @@ To explore efficient autonomous robot navigation through intelligent path planni
 
 
 
+## Key Findings & Results
+
+- Implemented and compared three pathfinding algorithms: BFS, Dijkstra's Algorithm, and A* Search.
+- Evaluated algorithm performance using execution time measurements.
+- Conducted obstacle density experiments to evaluate navigation robustness.
+- Navigation success rate decreased as obstacle density increased.
+- The recorded success rate was 100% at 20% obstacle density, 40% at 30%, and 0% at 40% and 50%.
+
+### Conclusion
+
+The project demonstrates algorithm-based autonomous pathfinding and evaluates its performance under different obstacle density conditions. The experiments highlight the challenges of reliable navigation in increasingly cluttered environments.
+
 ## Author
 **Raghav Somani**
 
